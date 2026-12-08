@@ -24,6 +24,20 @@
 				<key>1</key>
 				<dict>
 					<key>name</key>
+					<string>storage.type.class.todo</string>
+				</dict>
+			</dict>
+			<key>match</key>
+			<string>(?:^|\s)(((?:[-*+]|\d+[.)])\s*)?\[(?: |[xX✓])?\])</string>
+			<key>name</key>
+			<string>comment.line.checkbox.todo</string>
+		</dict>
+		<dict>
+			<key>captures</key>
+			<dict>
+				<key>1</key>
+				<dict>
+					<key>name</key>
 					<string>markup.underline.link.radar</string>
 				</dict>
 			</dict>
